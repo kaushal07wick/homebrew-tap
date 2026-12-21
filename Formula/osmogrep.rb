@@ -9,8 +9,8 @@ class Osmogrep < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/kaushal07wick/OsmoGrep/releases/download/v0.4.11/osmogrep-aarch64-apple-darwin.tar.gz"
-      sha256 "6b381bc3dab35fd61ea1201429510c530014195e9d89bf2620d143c57059954c"
+      url "https://github.com/kaushal07wick/OsmoGrep/releases/download/v0.4.12/osmogrep-aarch64-apple-darwin.tar.gz"
+      sha256 "c8506173a55ce1731138fa2c5a464345b4bff81af5607082b5fab2be691d8d7c"
     end
   end
 
@@ -19,8 +19,8 @@ class Osmogrep < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/kaushal07wick/OsmoGrep/releases/download/v0.4.11/osmogrep-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "099f60646239a615463b2631785b89f5a9958d62ef5b25c1a963968d479b6b67"
+      url "https://github.com/kaushal07wick/OsmoGrep/releases/download/v0.4.12/osmogrep-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5ba1eec96ba086bb68e30638bdbb388d84cd4e936e8ecea0077d6e5c8d200a09"
     end
   end
 
