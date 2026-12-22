@@ -1,6 +1,6 @@
 cask "antimatter" do
-  version "0.11.1"
-  sha256 "93dd96d7439e323bfa6731f5d76b526e81eca5395fabae7f77077488f03f8e51"
+  version "0.11.2"
+  sha256 "29d0e13bf7b62bbb982d9485e4d66830780f605c16a492fdb65d02a5f0f82b5d"
 
   url "https://github.com/kaushal07wick/antimatter-releases/releases/download/v#{version}/Antimatter-#{version}-arm64.dmg"
   name "Antimatter"
